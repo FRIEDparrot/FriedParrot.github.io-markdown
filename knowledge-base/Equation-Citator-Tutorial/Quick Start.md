@@ -5,7 +5,9 @@
 > 2. For more special needs like essay drafting, you may check [[Equation-Citator-Tutorial/Useful Tricks and techniques]] for more practical tricks that can be commonly used in this plugin. 
 > 3. There are also several useful css snippets in the `tutorials/useful css snippets/` folder. You can also check them out. 
 
-![[Equation-Citator-Tutorial/assets/Equation Citator Logo.png|fig:1|title:Equation Citator|250]]
+![[Equation-Citator-Tutorial/assets/Quick Start 2026-07-08 18.49.57.excalidraw|fig:F1]]
+
+![[Equation-Citator-Tutorial/assets/Equation Citator Logo.png|title:Equation Citator|fig:F2|250]]
 $$
 test \tag{P1}
 $$
@@ -159,7 +161,7 @@ The cross-file citation **relies on the built-in footnote system of obsidian** :
 [^2]: [[Document_B|Report B]]
 ```
 
-The syntax is: `$\ref{eq:footnote^{tag}}$`,  For example, we can cite $\ref{eq:1^{eq:M1}}$  and  $\ref{table:1^{test-table}}$ 
+The syntax is: `$\ref{eq:footnote^{tag}}$`,  For example, we can cite $\ref{eq:1^{M1}}$  and  $\ref{table:1^{test-table}}$ 
 
 ### 1.4 Interactive Features
 The following interactive features are really useful for you to quickly check and manage your equations, supports are listed in following table :
@@ -203,9 +205,9 @@ Hekko \tag{5.1.2}
 $$
 We support both wiki link and markdown link format.
 
-![[Equation-Citator-Tutorial/assets/minecraft-test-image.png|fig:1.3|title:minecraft|desc:a test minecraft picture example|200]]
+![[Equation-Citator-Tutorial/assets/minecraft-test-image.png|title:minecraft|desc:a test minecraft picture example|fig:5.1|200]]
 
-We can use $\ref{fig:1.3}$ to cite the above **figure**. 
+We can use $\ref{fig:5.1}$ to cite the above **figure**. 
 
 This will create :
 - A figure with label `fig:1.3`
@@ -221,14 +223,14 @@ This will create :
 
 #### 2. Support for Excalidraw and section preview
 
-![[Equation-Citator-Tutorial/assets/Excalidraw Support.png|fig:1.5|357]]
-Also, after `v1.3.3`, we can also cite the `excalidraw` image with same syntax  $\ref{fig:1.5, }$. 
+![[Equation-Citator-Tutorial/assets/Excalidraw Support.png|fig:F3|357]]
+Also, after `v1.3.3`, we can also cite the `excalidraw` image with same syntax  $\ref{fig:F3}$. 
 
 Note the `excalidraw` and `excalidraw.md` should be included in the `settings > Display (Categorical) > Others > Extension names using Markdown renderer`, the extension `excalidraw.md` must be added. 
 
-But **since the grammar of external file link view `![[#(3) Citing Clarity|fig:1.6]]` is same as image**, we still reckon it a valid image. So when `md` is in the `Extension names using Markdown renderer` setting, we can even cite the section preview as $\ref{fig:1.6, }$ (but there would be no caption) :$\ref{table:2.1}$ 
+But **since the grammar of external file link view `![[#(3) Citing Clarity|fig:1.6]]` is same as image**, we still reckon it a valid image. So when `md` is in the `Extension names using Markdown renderer` setting, we can even cite the section preview as $\ref{fig:F4}$ (but there would be no caption) :$\ref{table:2.1}$ 
 
-![[#(3) Citing Clarity|fig:1.6]]
+![[#(3) Citing Clarity|fig:F4]]
 
 #### 3. Auto-numbering Figures and rename tags
 
@@ -238,11 +240,11 @@ To rename figure tags, you can right-click image to select the whole, and select
 
 #### 4. Limitations 
 
-> Note this plugin doesn't support creating caption for markdown link format images from web-link. But you can still cite it with $\ref{fig:1.7}$. 
+> Note this plugin doesn't support creating caption for markdown link format images from web-link. But you can still cite it with $\ref{fig:F5}$. 
 > 
 > **Why we not support** : We add caption inside class `.internal-embed image-embed`, and web-link image is rendered as `<img>` without this wrapper class. Creating element outside those images would cause some issue in editing. You can simply use `copy image` in your browser and paste it to make it a local image file.
 
-![fig:1.7|200](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJUGwUw60NYwnmZEKiGJtoRXpa56J1Ko0QjA&s)
+![fig:F5|200](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJUGwUw60NYwnmZEKiGJtoRXpa56J1Ko0QjA&s)
 
 
 ### 2) Callout Citations 
@@ -308,7 +310,7 @@ By default, the panel uses a **reliable rendering method** that ensures equation
 Equation Manage panel is one of the most powerful feature of v1.3.0, it allows you to cite and search equation fast and easy, **No need to scroll or remember syntax or equation numbers!** 
 
 #### 3.1 Usage of buttons on panel toolbar 
-![[Equation-Citator-Tutorial/assets/panel_toolbars.png|234]]
+![[Equation-Citator-Tutorial/assets/panel_toolbars.png|fig:F6|234]]
 
 We use the button on `outline` mode for tutorial, The main panel includes following buttons :  
 1. Preview item select : select between `equations`, `figures` and `callouts` to preview in the panel.
