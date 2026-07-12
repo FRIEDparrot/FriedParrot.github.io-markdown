@@ -10,28 +10,12 @@
     {
       "prefix": "table:",
       "format": "Table. #"
-    },
-    {
-      "prefix": "thm:",
-      "format": "Theorem. #"
-    },
-    {
-      "prefix": "def:",
-      "format": "Definition. #"
-    },
-    {
-      "prefix": "note:",
-      "format": "Notation. #"
-    },
-    {
-      "prefix": "lem:",
-      "format": "Lemma. #"
     }
   ],
   "enableRichAutoCompleteHoverPreview": true,
   "richAutoCompletePreviewDelayTime": 1500,
   "renderImageCaptionsAndDescriptions": true,
-  "enableRenderFigureInfoInPreview": false,
+  "enableRenderFigureInfoInPreview": true,
   "enableCenterTableInCallout": true,
   "multiCitationDelimiter": ",",
   "multiCitationDelimiterRender": ", ",
@@ -43,7 +27,7 @@
   "fileCiteDelimiter": "^",
   "cacheUpdateTime": 5000,
   "cacheCleanTime": 300000,
-  "citationColorInPdf": "#4199e1",
+  "citationColorInPdf": "#4199df",
   "websiteNotesExportFolder": "D:\\Parrot works\\obsidian-equation-citator\\tutorials",
   "websiteNotesExportIgnoredFilePatterns": [
     "*.excalidraw.md"
@@ -51,7 +35,7 @@
   "websiteNotesExcludedFolders": [
     {
       "path": "🗒️Templates",
-      "completelyIgnore": false
+      "completelyIgnore": true
     }
   ],
   "addImageCaptionsInPdf": false,
@@ -77,7 +61,7 @@
   "enableAutoNumberTaggedFigsOnly": false,
   "enableTypstMode": false,
   "typstBoxSymbol": "boxed",
-  "debugMode": true,
+  "debugMode": false,
   "extensionsUseMarkdownRenderer": [
     "excalidraw",
     "excalidraw.md",
@@ -104,70 +88,31 @@
     "figCitationFormat",
     "enableCrossFileCitation",
     "enableRenderLocalFileName",
+    "renderImageCaptionsAndDescriptions",
     "multiCitationDelimiter",
     "multiCitationDelimiterRender",
     "enableContinuousCitation",
+    "websiteNotesExportFolder",
+    "websiteNotesExportIgnoredFilePatterns",
+    "websiteNotesExcludedFolders",
     "calloutCitationPrefixes",
     "autoNumberDelimiter",
     "enableAutoNumberEquationsInQuotes",
     "enableUpdateTagsInAutoNumber",
     "enableTypstMode",
+    "useFastMathRenderer",
     "cacheUpdateTime",
     "cacheCleanTime",
     "debugMode"
   ],
   "equationManagePanelLazyUpdateTime": 5000,
   "equationManagePanelFileCheckInterval": 1000,
-  "equationManagePanelDefaultViewType": "outline",
+  "equationManagePanelDefaultViewType": "list",
   "equationManagePanelPreviewObjectType": "equation",
   "equationManagePanelFilterTagOnlyEquation": false,
   "equationManagePanelEnableRenderHeadingsOnly": false,
   "equationManagePanelFilterBoxedEquation": false,
   "skipFirstlineInBoxedFilter": false,
-  "equationWidgetRightClickCopyType": "eq",
-  "useFastMathRenderer": true,
-  "quoteCitationPrefixes": [
-    {
-      "prefix": "table:",
-      "format": "Table. #"
-    },
-    {
-      "prefix": "NOTE:",
-      "format": "Note. #"
-    },
-    {
-      "prefix": "thm:",
-      "format": "Theorem. #"
-    }
-  ],
-  "enableAutoNumberGlobalPrefix": true,
-  "equationManagePanelfileCheckInterval": 1000,
-  "citationPopoverContainerWidth": 650,
-  "citationPopoverContainerHeight": 400,
-  "citationColor": "#a288f9",
-  "citationHoverColor": "#c5b6fc",
-  "fileSuperScriptColor": "#8e77e1",
-  "fileSuperScriptHoverColor": "#6d50e0",
-  "citationWidgetColor": [
-    "#ffffff",
-    "#f8f9fa",
-    "#f5f6f7",
-    "#e9ecef",
-    "#dee2e6"
-  ],
-  "citationWidgetColorDark": [
-    "#1e1e1e",
-    "#2d2d2d",
-    "#252525",
-    "#3a3a3a",
-    "#404040"
-  ],
-  "renderLocalFileName": true,
-  "fileSuperScriptColorInPdf": "#000000",
-  "autoNumberPrefixEnabled": false,
-  "autoNumberPrefix": "",
-  "autoNumberEquationsInQuotes": false,
-  "enableUpdateTagsInAutoNumbering": true,
-  "deleteRepeatTagsInAutoNumbering": true,
-  "deleteUnusedTagsInAutoNumbering": false
+  "equationWidgetRightClickCopyType": "full",
+  "useFastMathRenderer": false
 }

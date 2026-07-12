@@ -4,60 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "fe7578049bf595a4",
+        "id": "3ef89456a04bf235",
         "type": "tabs",
         "children": [
           {
-            "id": "f1449fc6f3538767",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "en/6. Build your website with Live Citation Feature.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "6. Build your website with Live Citation Feature"
-            }
-          },
-          {
-            "id": "e9f37f2431e55921",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "zh-CN/2. 快速入门.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2. 快速入门"
-            }
-          },
-          {
-            "id": "daaf4dd77c194615",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "zh-CN/3. 公式管理面板.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "3. 公式管理面板"
-            }
-          }
-        ],
-        "currentTab": 2
-      },
-      {
-        "id": "606efa6c4c9c9568",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "ec5808c2cc67bf03",
+            "id": "f6b17b97d5b4cf16",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -93,7 +44,7 @@
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
-              "title": "文件列表"
+              "title": "Files"
             }
           },
           {
@@ -212,67 +163,60 @@
               "icon": "lucide-list",
               "title": "Outline of 2. Get Started"
             }
-          },
-          {
-            "id": "b29a8f14ce4122b1",
-            "type": "leaf",
-            "state": {
-              "type": "equation-arrange-panel",
-              "state": {},
-              "icon": "square-pi",
-              "title": "Equations arrange panel"
-            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 402.5,
-    "collapsed": true
+    "width": 402.5
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:打开快速切换": false,
-      "graph:查看关系图谱": false,
-      "canvas:新建白板": false,
-      "daily-notes:打开/创建今天的日记": false,
-      "templates:插入模板": false,
-      "command-palette:打开命令面板": false,
-      "bases:新建数据库": false,
-      "obsidian-excalidraw-plugin:新建绘图文件": false,
-      "equation-citator:自动编号当前文件公式": false,
-      "equation-citator:自动编号当前文件图表": false,
-      "equation-citator:打开公式管理面板": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "equation-citator:Auto-number current file equations": false,
+      "equation-citator:Auto-number current file figures": false,
+      "equation-citator:Open equation manage panel": false,
       "templater-obsidian:Templater": false
     }
   },
-  "active": "daaf4dd77c194615",
+  "active": "f6b17b97d5b4cf16",
   "lastOpenFiles": [
     "zh-CN/2. 快速入门.md",
-    "en/2. Get Started.md",
     "zh-CN/3. 公式管理面板.md",
-    "zh-CN/1. 开始之前.md",
-    "zh-CN/5. 进阶技巧.md",
     "zh-CN/4. 附加功能.md",
-    "zh-CN/跨文件引用.md",
     "zh-CN/6. 使用实时引用功能构建网站.md",
+    "zh-CN/5. 进阶技巧.md",
+    "en/2. Get Started.md",
+    "zh-CN/跨文件引用.md",
+    "zh-CN/1. 开始之前.md",
+    "en/5. Become a Pro.md",
+    "en/6. Build your website with Live Citation Feature.md",
+    "en/Cross File Citations.md",
+    "en/3. Equation Manage Panel.md",
+    "en/1. Before We Start.md",
+    "downloads/projects/obsidian-equation-citator/css-snippets.zip.md",
+    "downloads/projects/obsidian-equation-citator",
+    "downloads/projects",
+    "downloads",
     "zh-CN/跨文件引用.md.tmp.32792.3eda5712f46b",
     "zh-CN/6. 使用实时引用功能构建网站.md.tmp.32792.32fba5280733",
     "zh-CN/5. 进阶技巧.md.tmp.32792.2ff711a658f6",
     "zh-CN/4. 附加功能.md.tmp.32792.27422ee764b7",
     "zh-CN/3. 公式管理面板.md.tmp.32792.da37dffd1e39",
     "zh-CN/2. 快速入门.md.tmp.32792.0c96c76ec3a6",
-    "en/6. Build your website with Live Citation Feature.md",
     "zh-CN/1. 开始之前.md.tmp.32792.3d5f17f8b6ec",
     "img/new link format settings.png",
-    "en/5. Become a Pro.md",
     "en/4. Additional Features.md",
-    "en/3. Equation Manage Panel.md",
-    "en/1. Before We Start.md",
     "en/README.md",
     "img/toolbar-panel.png",
-    "en/Cross File Citations.md",
     "🗒️Templates/TOOGLE_BOLD_HTML_FORM.md",
     "🗒️Templates/THREE_DIMENSION_VARIBLES.md",
     "🗒️Templates/THREE_DIMENSION_POINT.md",
@@ -281,11 +225,6 @@
     "🗒️Templates/OPEN_SURFACE_INTEGRAL_SIGNAL.md",
     "🗒️Templates/MATH_EQUATION_INSERT.md",
     "🗒️Templates/INSERT_ZETA_LOWERCASE.md",
-    "🗒️Templates/INSERT_XI_LOWERCASE.md",
-    "🗒️Templates/INSERT_VERTICALBAR_BRACKETS.md",
-    "🗒️Templates/INSERT_VERPHI.md",
-    "🗒️Templates",
-    "tutorials.zip",
-    "en.zip"
+    "🗒️Templates/INSERT_XI_LOWERCASE.md"
   ]
 }
