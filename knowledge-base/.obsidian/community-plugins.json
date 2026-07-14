@@ -1,4 +1,8 @@
 [
   "obsidian-excalidraw-plugin",
-  "equation-citator"
+  "quick-latex",
+  "equation-citator",
+  "obsidian-completr",
+  "obsidian-latex-suite",
+  "templater-obsidian"
 ]

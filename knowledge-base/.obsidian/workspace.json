@@ -4,33 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "f71a2d5602a15b11",
+        "id": "7f7df26d3c0df706",
         "type": "tabs",
         "children": [
           {
-            "id": "2222eaecfce95d91",
+            "id": "e74d0aaa6aacf0d9",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Equation-Citator-Tutorial/Quick Start.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Quick Start"
-            }
-          },
-          {
-            "id": "0b85e2d6930e1fbc",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Equation-Citator-Tutorial/assets/Quick Start 2026-07-08 18.49.57.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Quick Start 2026-07-08 18.49.57.excalidraw"
+              "title": "New tab"
             }
           }
         ]
@@ -90,7 +74,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 378.5
+    "width": 256.5
   },
   "right": {
     "id": "72ae3551721f50a7",
@@ -168,24 +152,44 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Equation-Citator-Tutorial/Quick Start.md",
+                "file": "📐 Advanced Mathematics/random-process/1. Markov-decision-process.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Quick Start"
+              "title": "Outline of 1. Markov-decision-process"
             }
           }
         ],
         "currentTab": 4
+      },
+      {
+        "id": "b636352bfde0c4cc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f7567d419c617688",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "📐 Advanced Mathematics/random-process/1. Markov-decision-process.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "Footnotes"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 409.5
+    "width": 295.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
+      "templater-obsidian:Templater": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -199,53 +203,53 @@
       "equation-citator:Open equation manage panel": false
     }
   },
-  "active": "2222eaecfce95d91",
+  "active": "e74d0aaa6aacf0d9",
   "lastOpenFiles": [
-    "Equation-Citator-Tutorial/assets/Quick Start 2026-07-08 18.49.57.excalidraw.md",
-    "Equation-Citator-Tutorial/Quick Start.md",
-    "Equation-Citator-Tutorial/Useful Tricks and techniques.md",
-    "Equation-Citator-Tutorial/Quick Start-exported.md",
+    "📐 Advanced Mathematics/combinatorics/1. Sigma-algebra and Lebesgue measure.md",
+    "📐 Advanced Mathematics/optimum-theories/1. Karush–Kuhn–Tucker (KKT) conditions.md",
+    "📐 Advanced Mathematics/optimum-theories",
+    "📐 Advanced Mathematics/random-process/1. Markov-decision-process.md",
+    "📐 Advanced Mathematics/random-process/assets/Pasted image 20260713232043.png",
+    "📐 Advanced Mathematics/random-process/assets/Pasted image 20260701144758.png",
+    "📐 Advanced Mathematics/random-process/assets",
+    "🗒️Templates/TOOGLE_BOLD_HTML_FORM.md",
+    "🗒️Templates/THREE_DIMENSION_VARIBLES.md",
+    "🗒️Templates/THREE_DIMENSION_POINT.md",
+    "🗒️Templates/SEQUENCE_X_UNKNOWVAR.md",
+    "🗒️Templates/OPEN_VOLUME_INTEGRAL.md",
+    "🗒️Templates/OPEN_SURFACE_INTEGRAL_SIGNAL.md",
+    "🗒️Templates/MATH_EQUATION_INSERT.md",
+    "🗒️Templates/INSERT_ZETA_LOWERCASE.md",
+    "🗒️Templates/INSERT_XI_LOWERCASE.md",
+    "🗒️Templates/INSERT_VERTICALBAR_BRACKETS.md",
+    "🗒️Templates/INSERT_VERPHI.md",
+    "🗒️Templates/INSERT_VECTOR_SIGNAL.md",
+    "🗒️Templates/INSERT_VAREPSILON_LOWERCASE.md",
+    "🗒️Templates/INSERT_UNDERLINE_TEXT.md",
+    "🗒️Templates/INSERT_UNDERLINE_SYMBOL.md",
+    "🗒️Templates/INSERT_TRANSPOSE_MATRIX.md",
+    "🗒️Templates/INSERT_TIMES_SIGN.md",
+    "🗒️Templates/INSERT_THETA_UPPERCASE.md",
+    "🗒️Templates/INSERT_THETA_LOWERCASE.md",
+    "🗒️Templates/INSERT_TAU_LOWERCASE.md",
+    "🗒️Templates/INSERT_TANGENT_SIGNAL.md",
+    "🗒️Templates/INSERT_SUPSET_SYMBOL.md",
+    "🗒️Templates/INSERT_SUPSET_EQUAL_SYMBOL.md",
+    "🗒️Templates",
+    "Untitled",
+    "📐 Advanced Mathematics/random-process",
+    "📐 Advanced Mathematics/New folder",
+    "📐 Advanced Mathematics/combinatorics/assets/1. Sigma-algebra and Lebesgue measure 2026-07-13 11.04.34.excalidraw.png",
+    "📐 Advanced Mathematics/combinatorics/assets",
+    "📐 Advanced Mathematics/combinatorics",
+    "Git workflow",
+    "📐 Advanced Mathematics",
     "Equation-Citator-Tutorial/assets/Equation Citator Logo_original.png",
-    "Equation-Citator-Tutorial/assets/Equation Citator Logo.excalidraw.md",
     "Equation-Citator-Tutorial/assets/Equation Citator Logo.excalidraw.png",
     "Equation-Citator-Tutorial/assets/Equation Citator Logo.png",
-    "Algorithms/KMP algorithm for sub-sequence-search.md",
-    "Equation-Citator-Tutorial/Test1.md",
-    "welcome.md",
-    "ModelTraining/index.md",
-    "ModelTraining/Concepts of Diffusion Model.md",
-    "knowledge/index.md",
-    "knowledge/ai/index.md",
-    "Equation-Citator-Tutorial/index.md",
-    "Algorithms/index.md",
-    "tutorial/index.md",
-    "tutorial",
     "Equation-Citator-Tutorial/assets/panel_toolbars.png",
-    "Equation-Citator-Tutorial/assets",
-    "Equation-Citator-Tutorial/Quick Start - Ori-exported.md",
     "Equation-Citator-Tutorial/tutorials/img/test_image.png",
     "Equation-Citator-Tutorial/tutorials/img/panel_toolbars.png",
-    "Equation-Citator-Tutorial/tutorials/img/Excalidraw Support.png",
-    "Equation-Citator-Tutorial/tutorials/img/Equation Citator Logo.png",
-    "Equation-Citator-Tutorial/tutorials/img",
-    "Equation-Citator-Tutorial/tutorials/test_image.png",
-    "Equation-Citator-Tutorial/tutorials/panel_toolbars.png",
-    "Equation-Citator-Tutorial/tutorials/Excalidraw Support.md",
-    "Equation-Citator-Tutorial/tutorials/Equation Citator Logo.excalidraw.md",
-    "Equation-Citator-Tutorial/tutorials",
-    "Equation-Citator-Tutorial/Quick Start - Ori.md",
-    "Equation-Citator-Tutorial/Quick Start - Copy.md",
-    "Excalidraw Support.md",
-    "index.md",
-    "assets/bak",
-    "Equation-Citator-Tutorial/Equation Citator Logo.excalidraw.md",
-    "Equation-Citator-Tutorial/Excalidraw Support.md",
-    "knowledge/Quick Start.md",
-    "Equation-Citator-Tutorial/img",
-    "Equation-Citator-Tutorial/New folder",
-    "Equation-Citator-Tutorial",
-    "_tags/excalidraw/index.md",
-    "_tags/excalidraw",
-    "_tags/deeplearning/diffusion-model"
+    "Equation-Citator-Tutorial/tutorials/img/Excalidraw Support.png"
   ]
 }
