@@ -11,10 +11,14 @@
             "id": "e74d0aaa6aacf0d9",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "📐 Advanced Mathematics/random-process/3. Evidence Lower Bound (ELBO).md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "3. Evidence Lower Bound (ELBO)"
             }
           }
         ]
@@ -74,7 +78,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 256.5
+    "width": 256.5,
+    "collapsed": true
   },
   "right": {
     "id": "72ae3551721f50a7",
@@ -189,7 +194,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "templater-obsidian:Templater": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -200,11 +204,14 @@
       "obsidian-excalidraw-plugin:New drawing": false,
       "equation-citator:Auto-number current file equations": false,
       "equation-citator:Auto-number current file figures": false,
-      "equation-citator:Open equation manage panel": false
+      "equation-citator:Open equation manage panel": false,
+      "templater-obsidian:Templater": false
     }
   },
   "active": "e74d0aaa6aacf0d9",
   "lastOpenFiles": [
+    "📐 Advanced Mathematics/random-process/assets/Variational AutoEncoder 2025-08-22 16.51.50.excalidraw.png",
+    "📐 Advanced Mathematics/random-process/3. Evidence Lower Bound (ELBO).md",
     "📐 Advanced Mathematics/combinatorics/1. Sigma-algebra and Lebesgue measure.md",
     "📐 Advanced Mathematics/optimum-theories/1. Karush–Kuhn–Tucker (KKT) conditions.md",
     "📐 Advanced Mathematics/optimum-theories",
@@ -233,8 +240,6 @@
     "🗒️Templates/INSERT_THETA_LOWERCASE.md",
     "🗒️Templates/INSERT_TAU_LOWERCASE.md",
     "🗒️Templates/INSERT_TANGENT_SIGNAL.md",
-    "🗒️Templates/INSERT_SUPSET_SYMBOL.md",
-    "🗒️Templates/INSERT_SUPSET_EQUAL_SYMBOL.md",
     "🗒️Templates",
     "Untitled",
     "📐 Advanced Mathematics/random-process",
